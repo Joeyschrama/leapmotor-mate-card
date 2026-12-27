@@ -1,0 +1,10 @@
+{
+  "labelColor": "#111a2b",
+  "badges": [
+    { "file": "release", "label": "release", "metric": "release", "color": "#16a34a" },
+    { "file": "downloads", "label": "downloads", "metric": "downloads", "color": "#4ade80" },
+    { "file": "stars", "label": "stars", "metric": "stars", "color": "#f2c14e" },
+    { "file": "home-assistant", "label": "Home Assistant", "value": "2026.8+", "color": "#0f766e" },
+    { "file": "license", "label": "license", "value": "MIT", "color": "#2563eb" }
+  ]
+}
