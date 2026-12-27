@@ -5,9 +5,11 @@
 <!-- ha-marketplace:exclude-start -->
 
 <p align="center">
-  <a href="https://github.com/Joeyschrama/leapmotor-mate-card/releases/latest"><img src="https://img.shields.io/github/v/release/Joeyschrama/leapmotor-mate-card?style=for-the-badge&label=release&labelColor=111a2b&color=16a34a" alt="Latest release"></a>
-  <a href="https://www.home-assistant.io"><img src="https://img.shields.io/badge/Home_Assistant-2026.8+-0f766e?style=for-the-badge&labelColor=111a2b" alt="Home Assistant 2026.8 or newer"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2563eb?style=for-the-badge&labelColor=111a2b" alt="MIT license"></a>
+  <a href="https://github.com/Joeyschrama/leapmotor-mate-card/releases/latest"><img src="https://raw.githubusercontent.com/Joeyschrama/leapmotor-mate-card/badges/release.svg" alt="Latest release"></a>
+  <a href="https://github.com/Joeyschrama/leapmotor-mate-card/releases"><img src="https://raw.githubusercontent.com/Joeyschrama/leapmotor-mate-card/badges/downloads.svg" alt="Number of downloads"></a>
+  <a href="https://github.com/Joeyschrama/leapmotor-mate-card/stargazers"><img src="https://raw.githubusercontent.com/Joeyschrama/leapmotor-mate-card/badges/stars.svg" alt="Number of stars"></a>
+  <a href="https://www.home-assistant.io"><img src="https://raw.githubusercontent.com/Joeyschrama/leapmotor-mate-card/badges/home-assistant.svg" alt="Home Assistant 2026.8 or newer"></a>
+  <a href="LICENSE"><img src="https://raw.githubusercontent.com/Joeyschrama/leapmotor-mate-card/badges/license.svg" alt="MIT license"></a>
 </p>
 
 <p align="center">
